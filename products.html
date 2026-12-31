@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<!-- PetCare Palace: PRODUCTS PAGE (products.html) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop grain-free kibble, biodegradable poop bags, hemp toys, herbal shampoo and natural treats with discounted prices.">
+  <meta name="keywords" content="grain-free kibble, poop bags, hemp dog toy, herbal pet shampoo, pet treats">
+  <meta name="author" content="Your Group Name">
+
+  <title>PetCare Palace | Products</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS: these rules are only needed on the products page -->
+  <style>
+    /* short description under each product name */
+    .description {
+      font-size: 13px;
+      text-align: left;
+    }
+
+    /* "You save" line in green */
+    .saving {
+      color: #1f7a45;
+      font-size: 13px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR AND HEADER ===== -->
+  <div class="top-bar">Organic and natural care for the pets you love</div>
+
+  <header>
+    <table width="100%">
+      <tr>
+        <td>
+          <a href="index.html"><img src="images/logo.png" alt="PetCare Palace logo - go to home page" width="210" height="49"></a>
+        </td>
+        <td class="menu-cell">
+          <nav>
+            <a class="nav-link" href="index.html">Home</a> |
+            <a class="nav-link current" href="products.html">Products</a> |
+            <a class="nav-link" href="blog.html">Blog</a> |
+            <a class="nav-link" href="research.html">Research</a> |
+            <a class="nav-link" href="about.html">About Us</a> |
+            <a class="nav-link" href="contact.html">Contact</a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <div class="page-banner">
+    <h1>Our Natural Products</h1>
+    <p>Actual prices are crossed out. You pay the discounted price.</p>
+  </div>
+
+  <main>
+
+    <!-- Breadcrumb: shows where the visitor is -->
+    <p class="small-text"><a href="index.html">Home</a> &gt; Products</p>
+
+    <!-- ===== BASKET SUMMARY: JavaScript updates the spans ===== -->
+    <section id="basket-box">
+      <h3>Your basket</h3>
+      <p>
+        Items: <strong><span id="basket-count">0</span></strong> |
+        Total: <strong>Rs. <span id="basket-total">0</span></strong>
+      </p>
+      <p class="small-text" id="basket-items">Your basket is empty.</p>
+      <p><a class="button" href="#basket-box" onclick="clearBasket(); return false;">Clear basket</a></p>
+    </section>
+
+    <!-- ===== PRODUCT GRID: 2 rows of 3 cards ===== -->
+    <section>
+      <table width="100%">
+
+        <!-- First row -->
+        <tr>
+          <!-- Product 1 -->
+          <td class="card-cell" width="33%">
+            <img class="fluid" src="images/product-kibble.png" alt="Orange bag of grain-free chicken and pumpkin kibble">
+            <h3>Grain-Free Chicken &amp; Pumpkin Kibble</h3>
+            <p class="description">2 kg dry food for adult dogs, made with chicken and pumpkin and no wheat or corn. Ask your vet before changing your dog's diet.</p>
+            <p><del class="price-old">Rs. 2,200</del> <ins class="price-new">Rs. 1,850</ins><br><span class="saving">You save Rs. 350</span></p>
+            <p><a class="button" href="#basket-box" onclick="addToBasket('Grain-Free Kibble', 1850); return false;">Add to basket</a></p>
+          </td>
+
+          <!-- Product 2 -->
+          <td class="card-cell" width="33%">
+            <img class="fluid" src="images/product-poop-bags.png" alt="Three green rolls of biodegradable poop bags">
+            <h3>Biodegradable Poop Bags</h3>
+            <p class="description">8 rolls of 15 bags each. Plant-based material that breaks down more easily than ordinary plastic.</p>
+            <p><del class="price-old">Rs. 650</del> <ins class="price-new">Rs. 499</ins><br><span class="saving">You save Rs. 151</span></p>
+            <p><a class="button" href="#basket-box" onclick="addToBasket('Biodegradable Poop Bags', 499); return false;">Add to basket</a></p>
+          </td>
+
+          <!-- Product 3 -->
+          <td class="card-cell" width="33%">
+            <img class="fluid" src="images/product-hemp-toy.png" alt="Knotted hemp rope tug toy for dogs">
+            <h3>Hemp Rope Tug Toy</h3>
+            <p class="description">Strong knotted toy made from hemp fibre, for tug-of-war and fetch. Always supervise your dog during play.</p>
+            <p><del class="price-old">Rs. 750</del> <ins class="price-new">Rs. 600</ins><br><span class="saving">You save Rs. 150</span></p>
+            <p><a class="button" href="#basket-box" onclick="addToBasket('Hemp Rope Toy', 600); return false;">Add to basket</a></p>
+          </td>
+        </tr>
+
+        <!-- Second row -->
+        <tr>
+          <!-- Product 4 -->
+          <td class="card-cell">
+            <img class="fluid" src="images/product-shampoo.png" alt="Green pump bottle of herbal oatmeal and neem pet shampoo">
+            <h3>Herbal Oatmeal &amp; Neem Shampoo</h3>
+            <p class="description">300 ml gentle shampoo with oatmeal and neem for dogs. Keep out of eyes and rinse well.</p>
+            <p><del class="price-old">Rs. 890</del> <ins class="price-new">Rs. 720</ins><br><span class="saving">You save Rs. 170</span></p>
+            <p><a class="button" href="#basket-box" onclick="addToBasket('Herbal Shampoo', 720); return false;">Add to basket</a></p>
+          </td>
+
+          <!-- Product 5 -->
+          <td class="card-cell">
+            <img class="fluid" src="images/product-treats.png" alt="Jar of bone shaped pumpkin and oat training treats">
+            <h3>Pumpkin &amp; Oat Training Treats</h3>
+            <p class="description">200 g of small treats, handy for reward-based training. Treats should stay a small part of the daily diet.</p>
+            <p><del class="price-old">Rs. 450</del> <ins class="price-new">Rs. 380</ins><br><span class="saving">You save Rs. 70</span></p>
+            <p><a class="button" href="#basket-box" onclick="addToBasket('Training Treats', 380); return false;">Add to basket</a></p>
+          </td>
+
+          <!-- Product 6 -->
+          <td class="card-cell">
+            <img class="fluid" src="images/product-collar.png" alt="Olive green hemp dog collar and matching lead">
+            <h3>Hemp Collar &amp; Lead Set</h3>
+            <p class="description">Soft hemp collar with a name tag and a matching lead. Medium size, for necks of 35 to 50 cm.</p>
+            <p><del class="price-old">Rs. 1,400</del> <ins class="price-new">Rs. 1,150</ins><br><span class="saving">You save Rs. 250</span></p>
+            <p><a class="button" href="#basket-box" onclick="addToBasket('Hemp Collar and Lead', 1150); return false;">Add to basket</a></p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== PRICE LIST TABLE using rowspan and colspan ===== -->
+    <section>
+      <h2 class="center">Price list at a glance</h2>
+      <table class="data-table" width="100%">
+        <tr>
+          <th rowspan="2">Category</th>
+          <th rowspan="2">Product</th>
+          <th colspan="2">Price (Rs.)</th>
+        </tr>
+        <tr>
+          <th>Actual</th>
+          <th>Discounted</th>
+        </tr>
+        <tr>
+          <td class="cell" rowspan="2"><strong>Food</strong></td>
+          <td class="cell">Grain-Free Kibble</td>
+          <td class="cell">2,200</td>
+          <td class="cell">1,850</td>
+        </tr>
+        <tr>
+          <td class="cell">Training Treats</td>
+          <td class="cell">450</td>
+          <td class="cell">380</td>
+        </tr>
+        <tr>
+          <td class="cell" rowspan="2"><strong>Care</strong></td>
+          <td class="cell">Biodegradable Poop Bags</td>
+          <td class="cell">650</td>
+          <td class="cell">499</td>
+        </tr>
+        <tr>
+          <td class="cell">Herbal Shampoo</td>
+          <td class="cell">890</td>
+          <td class="cell">720</td>
+        </tr>
+        <tr>
+          <td class="cell" rowspan="2"><strong>Play and walks</strong></td>
+          <td class="cell">Hemp Rope Toy</td>
+          <td class="cell">750</td>
+          <td class="cell">600</td>
+        </tr>
+        <tr>
+          <td class="cell">Hemp Collar and Lead</td>
+          <td class="cell">1,400</td>
+          <td class="cell">1,150</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Inline CSS: a single centred note -->
+    <p class="small-text" style="text-align: center;">This is a student demonstration shop. No real payment or delivery takes place.</p>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>
+      <a class="footer-link" href="index.html">Home</a> |
+      <a class="footer-link" href="products.html">Products</a> |
+      <a class="footer-link" href="blog.html">Blog</a> |
+      <a class="footer-link" href="research.html">Research</a> |
+      <a class="footer-link" href="about.html">About Us</a> |
+      <a class="footer-link" href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 PetCare Palace. A student project for CC4057NI Introduction to Information Systems.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

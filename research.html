@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!-- PetCare Palace: RESEARCH PAGE (research.html) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comparison of the PetCare Palace website components with five other pet shop web pages.">
+  <meta name="keywords" content="website research, web components, comparison, pet shop websites">
+  <meta name="author" content="Your Group Name">
+
+  <title>PetCare Palace | Research</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS: colouring for the comparison table on this page only -->
+  <style>
+    /* a component that was found */
+    .yes {
+      background-color: #dcead9;
+      text-align: center;
+      font-weight: bold;
+      padding: 9px;
+    }
+
+    /* a component that was not seen or still needs checking */
+    .no {
+      background-color: #ffffff;
+      color: #7c786d;
+      text-align: center;
+      padding: 9px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR AND HEADER ===== -->
+  <div class="top-bar">Organic and natural care for the pets you love</div>
+
+  <header>
+    <table width="100%">
+      <tr>
+        <td>
+          <a href="index.html"><img src="images/logo.png" alt="PetCare Palace logo - go to home page" width="210" height="49"></a>
+        </td>
+        <td class="menu-cell">
+          <nav>
+            <a class="nav-link" href="index.html">Home</a> |
+            <a class="nav-link" href="products.html">Products</a> |
+            <a class="nav-link" href="blog.html">Blog</a> |
+            <a class="nav-link current" href="research.html">Research</a> |
+            <a class="nav-link" href="about.html">About Us</a> |
+            <a class="nav-link" href="contact.html">Contact</a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <div class="page-banner">
+    <h1>Website Research</h1>
+    <p>What do other pet shop websites do, and how does ours compare?</p>
+  </div>
+
+  <main>
+
+    <!-- ===== THE FIVE REFERENCE PAGES ===== -->
+    <section class="card">
+      <h2>Reference web pages</h2>
+      <ol>
+        <li><a href="https://www.petsmart.com/dog/grooming-supplies/shampoos-and-conditioners" target="_blank">PetSmart: dog shampoos and conditioners</a></li>
+        <li><a href="https://www.petco.com/brand/west-paw" target="_blank">Petco: West Paw brand page</a></li>
+        <li><a href="https://earthbath.com" target="_blank">earthbath: home page</a></li>
+        <li><a href="https://www.homesalive.ca/brands/earthbath.html" target="_blank">Homes Alive Pets: earthbath brand page</a></li>
+        <li><a href="https://thehonestkitchen.com/" target="_blank">The Honest Kitchen: home page</a></li>
+      </ol>
+      <p class="small-text">Viewed in December 2026. Online shops change often, so some features may look different today.</p>
+    </section>
+
+    <!-- ===== WHAT STANDS OUT ON EACH SITE ===== -->
+    <section>
+      <h2>Components that stand out</h2>
+      <table class="data-table" width="100%">
+        <tr>
+          <th width="20%">Website</th>
+          <th width="45%">Components it has more of than others</th>
+          <th width="35%">What we learned</th>
+        </tr>
+        <tr>
+          <td class="cell"><strong>PetSmart</strong></td>
+          <td class="cell">Breadcrumb trail, rating and price filters, sorting menu, result count, numbered pages, adoption counter</td>
+          <td class="cell">A breadcrumb helps visitors know where they are.</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Petco</strong></td>
+          <td class="cell">Very large menu, search bar, many filters including delivery choice, store selector, rewards sign-up</td>
+          <td class="cell">Big shops need search and filters. Six products do not.</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>earthbath</strong></td>
+          <td class="cell">Image slideshow, shop by concern, store finder, customer testimonials, social photo section, newsletter</td>
+          <td class="cell">Pictures and clear groups make browsing friendly.</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Homes Alive</strong></td>
+          <td class="cell">Regular price, sale price and saving on each product, compare and wish list, questions and answers section</td>
+          <td class="cell">Showing the saving makes a discount easy to understand.</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>The Honest Kitchen</strong></td>
+          <td class="cell">Sale banner, food quiz, ingredient badges such as "No Wheat", shop by food type, store locator text</td>
+          <td class="cell">Short badges explain a shop's values quickly.</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== COMPONENT BY COMPONENT CONTRAST ===== -->
+    <section>
+      <h2>Component comparison</h2>
+      <p class="small-text">&#10003; = found on the page we viewed. &ndash; = we did not see it on that page.</p>
+      <table class="data-table" width="100%">
+        <tr>
+          <th>Component</th>
+          <th>PetSmart</th>
+          <th>Petco</th>
+          <th>earthbath</th>
+          <th>Homes Alive</th>
+          <th>Honest Kitchen</th>
+          <th>Our site</th>
+        </tr>
+        <tr>
+          <td class="cell">Discounted and actual price</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+        </tr>
+        <tr>
+          <td class="cell">Amount saved on each product</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+        </tr>
+        <tr>
+          <td class="cell">Add to basket or cart</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+        </tr>
+        <tr>
+          <td class="cell">Breadcrumb trail</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+        </tr>
+        <tr>
+          <td class="cell">Ingredient or value badges</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+        </tr>
+        <tr>
+          <td class="cell">Search box or search link</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+        </tr>
+        <tr>
+          <td class="cell">Filters and sorting</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+        </tr>
+        <tr>
+          <td class="cell">Reviews, ratings or testimonials</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="yes">&#10003;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+        </tr>
+        <tr>
+          <td class="cell">Articles with cited research</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="no">&ndash;</td>
+          <td class="yes">&#10003;</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== CONCLUSION OF THE RESEARCH ===== -->
+    <aside>
+      <h3>What we used and what we left out</h3>
+      <ul>
+        <li><strong>Used:</strong> old and new prices, amount saved, breadcrumb, value badges and a simple basket.</li>
+        <li><strong>Left out:</strong> search, filters and reviews. Our shop is small, and real reviews need a server and a database.</li>
+        <li><strong>Next step:</strong> add search and filters when the product range grows.</li>
+      </ul>
+    </aside>
+
+    <!-- Inline CSS: one centred call to action -->
+    <p style="text-align: center; margin: 30px 0;"><a class="button" href="products.html">See our products page</a></p>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>
+      <a class="footer-link" href="index.html">Home</a> |
+      <a class="footer-link" href="products.html">Products</a> |
+      <a class="footer-link" href="blog.html">Blog</a> |
+      <a class="footer-link" href="research.html">Research</a> |
+      <a class="footer-link" href="about.html">About Us</a> |
+      <a class="footer-link" href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 PetCare Palace. A student project for CC4057NI Introduction to Information Systems.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

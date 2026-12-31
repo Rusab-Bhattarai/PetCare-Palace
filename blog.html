@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<!-- PetCare Palace: BLOG PAGE (blog.html) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PetCare Palace blog: how technology changed daily life and business, pet nutrition advice and animal behaviour research.">
+  <meta name="keywords" content="technology, e-commerce, pet nutrition, pet health, animal behaviour research">
+  <meta name="author" content="Your Group Name">
+
+  <title>PetCare Palace | Blog</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS: only the blog has articles and a demonstration box -->
+  <style>
+    /* blog pictures take 70% of the page width */
+    .picture {
+      width: 70%;
+    }
+
+    /* each blog article is a white box */
+    article {
+      background-color: #ffffff;
+      border: 1px solid #ded7c6;
+      padding: 8px 24px;
+      margin: 18px 0;
+    }
+
+    /* the technology demonstration box */
+    #demo-box {
+      background-color: #eef4fb;
+      border: 2px solid #4f6d8a;
+      padding: 8px 24px;
+      margin: 14px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR AND HEADER ===== -->
+  <div class="top-bar">Organic and natural care for the pets you love</div>
+
+  <header>
+    <table width="100%">
+      <tr>
+        <td>
+          <a href="index.html"><img src="images/logo.png" alt="PetCare Palace logo - go to home page" width="210" height="49"></a>
+        </td>
+        <td class="menu-cell">
+          <nav>
+            <a class="nav-link" href="index.html">Home</a> |
+            <a class="nav-link" href="products.html">Products</a> |
+            <a class="nav-link current" href="blog.html">Blog</a> |
+            <a class="nav-link" href="research.html">Research</a> |
+            <a class="nav-link" href="about.html">About Us</a> |
+            <a class="nav-link" href="contact.html">Contact</a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <div class="page-banner">
+    <h1>PetCare Blog</h1>
+    <!-- Same-page jump links: each goes to the element with that id -->
+    <p>
+      <a href="#technology">Technology</a> |
+      <a href="#nutrition">Health and Nutrition</a> |
+      <a href="#behaviour">Behaviour Research</a>
+    </p>
+  </div>
+
+  <main>
+
+    <!-- ===== PART 1: TECHNOLOGY IN DAILY LIFE AND BUSINESS ===== -->
+    <section id="technology">
+      <h2>How technology has changed daily life and business</h2>
+
+      <figure class="center">
+        <img src="images/blog-technology.png" class="picture" alt="A dog beside a laptop showing an online pet shop and a phone confirming an order">
+        <figcaption class="small-text">Fig 1. Online shopping connects a pet owner, a shop and a delivery in a few taps.</figcaption>
+      </figure>
+
+      <p>The <strong>Internet</strong> is the network of connected computers, and the <strong>World Wide Web</strong> is the collection of linked pages that runs on it. Together they changed how people <em>learn, talk, shop and work</em>. A pet owner can now read care advice, message a vet and order food from one phone.</p>
+
+      <table class="data-table" width="100%">
+        <tr>
+          <th>Activity</th>
+          <th>Before</th>
+          <th>Today</th>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Shopping</strong> (daily life)</td>
+          <td class="cell">Visit shops in opening hours</td>
+          <td class="cell">Order online at any time</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Information</strong> (daily life)</td>
+          <td class="cell">Books, neighbours, waiting for a visit</td>
+          <td class="cell">Search websites and watch videos</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Payment</strong> (business)</td>
+          <td class="cell">Mostly cash</td>
+          <td class="cell">Cards, mobile wallets and bank apps</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Advertising</strong> (business)</td>
+          <td class="cell">Posters, radio and newspapers</td>
+          <td class="cell">Websites and social media</td>
+        </tr>
+        <tr>
+          <td class="cell"><strong>Stock records</strong> (business)</td>
+          <td class="cell">Written by hand in a register</td>
+          <td class="cell">Updated automatically in a database</td>
+        </tr>
+      </table>
+
+      <!-- Demonstration: the two buttons change the text using JavaScript -->
+      <h3 id="demo">Try it: then and now</h3>
+      <p>
+        <a class="button" href="#demo" onclick="showBefore(); return false;">Before the internet</a>
+        <a class="button" href="#demo" onclick="showToday(); return false;">Today</a>
+      </p>
+      <div id="demo-box">
+        <h3 id="demo-title">Buying pet food today</h3>
+        <ol>
+          <li id="demo-step-1">Open the website on a phone at any time.</li>
+          <li id="demo-step-2">Compare products and prices in seconds.</li>
+          <li id="demo-step-3">Pay digitally and have the bag delivered.</li>
+        </ol>
+        <p><mark id="demo-result">The order is recorded automatically.</mark></p>
+      </div>
+
+      <p>Technology also brings <strong>challenges</strong>: online scams, privacy risks, wrong information, and small shops that struggle to compete. Good websites help by being honest, easy to use and accessible.</p>
+    </section>
+
+    <hr>
+
+    <!-- ===== PART 2: PET HEALTH AND NUTRITION ===== -->
+    <section id="nutrition">
+      <h2>Pet health and nutrition</h2>
+
+      <figure class="center">
+        <img src="images/blog-nutrition.png" class="picture" alt="A food bowl with kibble, a carrot and an apple">
+        <figcaption class="small-text">Fig 2. Balanced meals come first; extras stay small.</figcaption>
+      </figure>
+
+      <article>
+        <h3>Treats: how much is too much?</h3>
+        <p>The World Small Animal Veterinary Association (WSAVA) advises that treats should be <strong>no more than 10%</strong> of a dog's daily calories. Treats do not replace a complete and balanced meal.</p>
+        <p class="small-text">Source: <a href="https://wsava.org/wp-content/uploads/2024/06/Feeding-treats-to-your-dog-v2.pdf" target="_blank">WSAVA, Feeding treats to your dog</a></p>
+      </article>
+
+      <article>
+        <h3>Foods that can harm your dog</h3>
+        <p>The same WSAVA guide warns owners to keep these away from dogs:</p>
+        <ul class="square-list">
+          <li>Chocolate and caffeine drinks</li>
+          <li>Grapes and raisins</li>
+          <li>Onions and garlic</li>
+          <li>Macadamia nuts, alcohol and the sweetener xylitol</li>
+        </ul>
+        <p class="small-text">If your dog eats any of these, contact a vet.</p>
+      </article>
+
+      <article>
+        <h3>Grain-free food: ask your vet first</h3>
+        <p>Grain-free does not automatically mean healthier. The United States Food and Drug Administration (FDA) has investigated reports of a heart disease called dilated cardiomyopathy (DCM) in dogs, many of them eating grain-free diets. In its December 2022 update it said the number of reports alone does not prove that a food caused the disease.</p>
+        <p><mark>Talk to a vet before changing your dog's diet.</mark></p>
+        <p class="small-text">Source: <a href="https://www.fda.gov/animal-veterinary/news-events/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy" target="_blank">FDA investigation page</a></p>
+      </article>
+    </section>
+
+    <hr>
+
+    <!-- ===== PART 3: ANIMAL BEHAVIOUR RESEARCH SUMMARIES ===== -->
+    <section id="behaviour">
+      <h2>Animal behaviour research</h2>
+
+      <figure class="center">
+        <img src="images/blog-behaviour.png" class="picture" alt="A happy dog and a cat closing its eyes">
+        <figcaption class="small-text">Fig 3. Research helps us understand what our pets are telling us.</figcaption>
+      </figure>
+
+      <article>
+        <h3>Cats and the slow blink</h3>
+        <p><strong>Study:</strong> Humphrey and others, <em>Scientific Reports</em>, 2020.</p>
+        <p><strong>Found:</strong> cats narrowed their eyes more when their owner slow-blinked at them, and were more likely to approach a stranger's hand after the stranger slow-blinked.</p>
+        <p><strong>Keep in mind:</strong> the study was small, so more research is useful.</p>
+        <p class="small-text">Source: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/" target="_blank">Read the study</a></p>
+      </article>
+
+      <article>
+        <h3>Sniffing games and a dog's mood</h3>
+        <p><strong>Study:</strong> Duranton and Horowitz, <em>Applied Animal Behaviour Science</em>, 2019.</p>
+        <p><strong>Found:</strong> after two weeks of daily nosework (searching by smell), dogs behaved more optimistically in a test. Dogs that practised heelwork did not change.</p>
+        <p class="small-text">Source: <a href="https://caninewelfare.centers.purdue.edu/resource/let-me-sniff-nosework-induces-positive-judgment-bias-in-pet-dogs" target="_blank">Purdue Canine Welfare Science summary</a></p>
+      </article>
+
+      <article>
+        <h3>Reward-based training</h3>
+        <p><strong>Study:</strong> Ziv, <em>Journal of Veterinary Behavior</em>, 2017 (a review of 17 studies).</p>
+        <p><strong>Found:</strong> harsh training methods can harm a dog's physical and mental health, and there was no evidence that they work better than rewards.</p>
+        <p class="small-text">Source: <a href="https://caninewelfare.centers.purdue.edu/resource/the-effects-of-using-aversive-training-methods-in-dogs-a-review" target="_blank">Purdue Canine Welfare Science summary</a></p>
+      </article>
+    </section>
+
+    <!-- Sidebar-style extra information -->
+    <aside>
+      <h3>Quick tip</h3>
+      <p>Try a slow blink with your cat today: look softly, close your eyes slowly, then open them.</p>
+      <!-- Inline CSS: a small one-off style for this hint -->
+      <p style="font-size: 13px;"><a href="#technology">Back to the top of the blog &uarr;</a></p>
+    </aside>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>
+      <a class="footer-link" href="index.html">Home</a> |
+      <a class="footer-link" href="products.html">Products</a> |
+      <a class="footer-link" href="blog.html">Blog</a> |
+      <a class="footer-link" href="research.html">Research</a> |
+      <a class="footer-link" href="about.html">About Us</a> |
+      <a class="footer-link" href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 PetCare Palace. A student project for CC4057NI Introduction to Information Systems.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

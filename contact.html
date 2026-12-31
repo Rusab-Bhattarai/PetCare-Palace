@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!-- PetCare Palace: CONTACT PAGE (contact.html) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact PetCare Palace with a question or an order enquiry using our online form.">
+  <meta name="keywords" content="contact, order enquiry, pet shop, feedback form">
+  <meta name="author" content="Your Group Name">
+
+  <title>PetCare Palace | Contact</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS: the form table exists only on this page -->
+  <style>
+    /* left column: the name of each field */
+    .form-name {
+      font-weight: bold;
+      padding: 10px;
+    }
+
+    /* right column: the input and its error message */
+    .form-input {
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR AND HEADER ===== -->
+  <div class="top-bar">Organic and natural care for the pets you love</div>
+
+  <header>
+    <table width="100%">
+      <tr>
+        <td>
+          <a href="index.html"><img src="images/logo.png" alt="PetCare Palace logo - go to home page" width="210" height="49"></a>
+        </td>
+        <td class="menu-cell">
+          <nav>
+            <a class="nav-link" href="index.html">Home</a> |
+            <a class="nav-link" href="products.html">Products</a> |
+            <a class="nav-link" href="blog.html">Blog</a> |
+            <a class="nav-link" href="research.html">Research</a> |
+            <a class="nav-link" href="about.html">About Us</a> |
+            <a class="nav-link current" href="contact.html">Contact</a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <div class="page-banner">
+    <h1>Contact Us</h1>
+    <p>Questions about a product or an order? Fill in the form below.</p>
+  </div>
+
+  <main>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <section class="card">
+      <h2>Send us a message</h2>
+      <p class="small-text">Please fill in every field. "Interested in" is optional.</p>
+
+      <!-- JavaScript adds the thank-you message here -->
+      <div id="form-result"></div>
+
+      <!-- onsubmit runs validateForm() before anything is sent -->
+      <form id="contact-form" action="#" method="post" onsubmit="return validateForm();">
+        <table width="100%">
+          <tr>
+            <td class="form-name" width="25%">Full name</td>
+            <td class="form-input">
+              <input class="field" type="text" id="full-name" name="fullname" placeholder="Your full name">
+              <br><span class="error-text" id="name-error"></span>
+            </td>
+          </tr>
+          <tr>
+            <td class="form-name">Email</td>
+            <td class="form-input">
+              <input class="field" type="text" id="email" name="email" placeholder="name@example.com">
+              <br><span class="error-text" id="email-error"></span>
+            </td>
+          </tr>
+          <tr>
+            <td class="form-name">Phone number</td>
+            <td class="form-input">
+              <input class="field" type="text" id="phone" name="phone" placeholder="98XXXXXXXX">
+              <br><span class="error-text" id="phone-error"></span>
+            </td>
+          </tr>
+          <tr>
+            <td class="form-name">Your pet</td>
+            <td class="form-input">
+              <!-- Radio buttons share one name, so only one can be chosen -->
+              <input type="radio" id="pet-dog" name="pet" value="dog"> Dog
+              <input type="radio" id="pet-cat" name="pet" value="cat"> Cat
+              <input type="radio" id="pet-other" name="pet" value="other"> Other
+              <br><span class="error-text" id="pet-error"></span>
+            </td>
+          </tr>
+          <tr>
+            <td class="form-name">Interested in</td>
+            <td class="form-input">
+              <!-- Checkboxes: any number can be chosen -->
+              <input type="checkbox" name="food" value="food"> Food
+              <input type="checkbox" name="grooming" value="grooming"> Grooming
+              <input type="checkbox" name="toys" value="toys"> Toys
+            </td>
+          </tr>
+          <tr>
+            <td class="form-name">Subject</td>
+            <td class="form-input">
+              <select class="field" id="subject" name="subject">
+                <option value="">-- Choose a subject --</option>
+                <option value="Product question">Product question</option>
+                <option value="Order enquiry">Order enquiry</option>
+                <option value="Feedback">Feedback</option>
+              </select>
+              <br><span class="error-text" id="subject-error"></span>
+            </td>
+          </tr>
+          <tr>
+            <td class="form-name">Message</td>
+            <td class="form-input">
+              <textarea class="field" id="message" name="message" rows="5" cols="30" placeholder="Type your message..."></textarea>
+              <br><span class="error-text" id="message-error"></span>
+            </td>
+          </tr>
+          <tr>
+            <td></td>
+            <td class="form-input">
+              <input class="button" type="submit" value="Send message">
+            </td>
+          </tr>
+        </table>
+      </form>
+    </section>
+
+    <!-- ===== STORE DETAILS (sample details, not a real shop) ===== -->
+    <aside id="store-info">
+      <h3>Store details</h3>
+      <p>
+        <strong>PetCare Palace</strong><br>
+        Kathmandu, Nepal<br>
+        Phone: 98XXXXXXXX<br>
+        Email: hello@petcarepalace.example
+      </p>
+      <table class="data-table" width="100%">
+        <tr>
+          <th>Day</th>
+          <th>Opening hours</th>
+        </tr>
+        <tr>
+          <td class="cell">Sunday to Friday</td>
+          <td class="cell">9:00 AM &ndash; 7:00 PM</td>
+        </tr>
+        <tr>
+          <td class="cell">Saturday</td>
+          <td class="cell">10:00 AM &ndash; 4:00 PM</td>
+        </tr>
+      </table>
+    </aside>
+
+    <!-- ===== COMMON QUESTIONS ===== -->
+    <section>
+      <h2>Common questions</h2>
+      <div class="card">
+        <h3>Is this a real shop?</h3>
+        <p>No. It is a student project, so nothing is sold or delivered.</p>
+      </div>
+      <div class="card">
+        <h3>Is my message sent anywhere?</h3>
+        <!-- Inline CSS: stress the important word -->
+        <p><span style="font-weight: bold;">No.</span> A static website has no server, so the form only checks your input and shows a reply on this page.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>
+      <a class="footer-link" href="index.html">Home</a> |
+      <a class="footer-link" href="products.html">Products</a> |
+      <a class="footer-link" href="blog.html">Blog</a> |
+      <a class="footer-link" href="research.html">Research</a> |
+      <a class="footer-link" href="about.html">About Us</a> |
+      <a class="footer-link" href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 PetCare Palace. A student project for CC4057NI Introduction to Information Systems.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

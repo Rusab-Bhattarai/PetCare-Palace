@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- PetCare Palace: HOME PAGE (index.html) -->
+<html lang="en">
+<head>
+  <!-- Page settings and information for browsers and search engines -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PetCare Palace sells organic and natural pet supplies: grain-free kibble, biodegradable poop bags, hemp toys and herbal grooming products.">
+  <meta name="keywords" content="pet shop, organic pet food, natural pet supplies, hemp toys, Nepal">
+  <meta name="author" content="Your Group Name">
+
+  <title>PetCare Palace | Home</title>
+
+  <!-- External CSS: styles shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS: used here because these two rules are only for the home page -->
+  <style>
+    /* the large greeting line above the sections */
+    #greeting {
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 22px;
+      color: #a8481b;
+    }
+
+    /* the current pet tip */
+    #tip-text {
+      font-size: 18px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR AND HEADER (same on every page) ===== -->
+  <div class="top-bar">Organic and natural care for the pets you love</div>
+
+  <header>
+    <!-- A table places the logo on the left and the menu on the right -->
+    <table width="100%">
+      <tr>
+        <td>
+          <a href="index.html"><img src="images/logo.png" alt="PetCare Palace logo - go to home page" width="210" height="49"></a>
+        </td>
+        <td class="menu-cell">
+          <nav>
+            <a class="nav-link current" href="index.html">Home</a> |
+            <a class="nav-link" href="products.html">Products</a> |
+            <a class="nav-link" href="blog.html">Blog</a> |
+            <a class="nav-link" href="research.html">Research</a> |
+            <a class="nav-link" href="about.html">About Us</a> |
+            <a class="nav-link" href="contact.html">Contact</a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <!-- ===== BANNER with background image ===== -->
+  <div class="hero">
+    <div class="hero-text">
+      <h1 class="hero-title">Natural care for happy pets</h1>
+      <p>Grain-free kibble, biodegradable poop bags, hemp-based toys and herbal grooming products, chosen with your pet and the planet in mind.</p>
+      <br>
+      <p><a class="button" href="products.html">Shop our products</a></p>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- JavaScript replaces this text with a greeting that matches the time -->
+    <p id="greeting">Welcome to PetCare Palace.</p>
+
+    <!-- Inline CSS: a one-off centred line used only here -->
+    <p style="text-align: center;">
+      <span class="badge">Organic ingredients</span>
+      <span class="badge">Biodegradable packaging</span>
+      <span class="badge">Herbal grooming</span>
+    </p>
+
+    <!-- Short description of every page (asked for in the coursework brief) -->
+    <section>
+      <h2 class="center">Explore our website</h2>
+      <table width="100%">
+        <tr>
+          <td class="card-cell" width="33%">
+            <h3><a href="products.html">Products</a></h3>
+            <p>Six natural products with actual and discounted prices, and a simple basket.</p>
+          </td>
+          <td class="card-cell" width="33%">
+            <h3><a href="blog.html">Blog</a></h3>
+            <p>How technology changed daily life, plus pet health, nutrition and behaviour research.</p>
+          </td>
+          <td class="card-cell" width="33%">
+            <h3><a href="research.html">Research</a></h3>
+            <p>We compare the features of our website with five other pet shop web pages.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="card-cell">
+            <h3><a href="about.html">About Us</a></h3>
+            <p>Meet the team behind the website: skills, education and experience.</p>
+          </td>
+          <td class="card-cell">
+            <h3><a href="contact.html">Contact</a></h3>
+            <p>Send us a question or an order enquiry using our form.</p>
+          </td>
+          <td class="card-cell">
+            <h3><a href="#tips">Pet Care Tips</a></h3>
+            <p>Jump down this page for a quick tip for your dog or cat.</p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Popular products: each picture is also a link -->
+    <section>
+      <h2 class="center">Popular this week</h2>
+      <table width="100%">
+        <tr>
+          <td class="card-cell" width="33%">
+            <figure>
+              <a href="products.html"><img class="fluid" src="images/product-kibble.png" alt="Orange bag of grain-free chicken and pumpkin kibble"></a>
+              <figcaption><strong>Grain-Free Kibble</strong><br><del class="price-old">Rs. 2,200</del> <ins class="price-new">Rs. 1,850</ins></figcaption>
+            </figure>
+          </td>
+          <td class="card-cell" width="33%">
+            <figure>
+              <a href="products.html"><img class="fluid" src="images/product-hemp-toy.png" alt="Knotted hemp rope tug toy for dogs"></a>
+              <figcaption><strong>Hemp Rope Toy</strong><br><del class="price-old">Rs. 750</del> <ins class="price-new">Rs. 600</ins></figcaption>
+            </figure>
+          </td>
+          <td class="card-cell" width="33%">
+            <figure>
+              <a href="products.html"><img class="fluid" src="images/product-shampoo.png" alt="Green pump bottle of herbal oatmeal and neem pet shampoo"></a>
+              <figcaption><strong>Herbal Shampoo</strong><br><del class="price-old">Rs. 890</del> <ins class="price-new">Rs. 720</ins></figcaption>
+            </figure>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Reasons to choose the shop -->
+    <section class="card">
+      <h2>Why choose PetCare Palace?</h2>
+      <ul class="square-list">
+        <li><strong>Natural products</strong> with clearly listed ingredients.</li>
+        <li><strong>Less waste:</strong> biodegradable and hemp-based choices.</li>
+        <li><strong>Honest information:</strong> our <a href="blog.html#nutrition">nutrition articles</a> show their sources.</li>
+        <li><strong>Easy shopping:</strong> clear actual and discounted prices.</li>
+      </ul>
+    </section>
+
+    <!-- Pet tip box: the button calls the nextTip() function -->
+    <aside id="tips">
+      <h3>Pet care tip</h3>
+      <p id="tip-text">Give your pet fresh, clean water every day.</p>
+      <p><a class="button" href="#tips" onclick="nextTip(); return false;">Show another tip</a></p>
+    </aside>
+
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer>
+    <p>
+      <a class="footer-link" href="index.html">Home</a> |
+      <a class="footer-link" href="products.html">Products</a> |
+      <a class="footer-link" href="blog.html">Blog</a> |
+      <a class="footer-link" href="research.html">Research</a> |
+      <a class="footer-link" href="about.html">About Us</a> |
+      <a class="footer-link" href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 PetCare Palace. A student project for CC4057NI Introduction to Information Systems.</p>
+  </footer>
+
+  <!-- External JavaScript file, loaded after the page content -->
+  <script src="js/script.js"></script>
+</body>
+</html>
